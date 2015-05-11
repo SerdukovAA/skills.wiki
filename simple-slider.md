@@ -2,3 +2,4 @@
 Реализация - [Перелистывание картинок](https://github.com/SerdukovAA/skills/blob/master/just-slider/slider.html)
 
 Разработано и использовано для слайдера главное страницы - [http://mosckow-eco.zz.mu/](http://mosckow-eco.zz.mu/)
+Кстати он тоже неплохо масштабируется при изменении размеров окна браузера.
